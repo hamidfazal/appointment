@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Dr. Fazal Wellness Screening — Portfolio</title>
+    <title>Dr. Hamid Fazal — Physician</title>
     <style>
         * {
             margin: 0;
@@ -14,106 +14,98 @@
             font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
             background: #f8fafc;
             color: #0f172a;
-            padding: 40px 20px;
-            line-height: 1.6;
+            line-height: 1.7;
+            padding: 30px 20px;
         }
         .container {
-            max-width: 900px;
+            max-width: 780px;
             margin: 0 auto;
             background: white;
             border-radius: 32px;
-            padding: 50px 45px;
-            box-shadow: 0 20px 60px -12px rgba(0, 0, 0, 0.15);
+            padding: 50px 40px;
+            box-shadow: 0 20px 60px -12px rgba(0, 0, 0, 0.10);
         }
-        h1 {
-            font-size: 36px;
+        .title {
+            font-size: 34px;
+            font-weight: 700;
             color: #065f46;
             letter-spacing: -0.5px;
-            border-bottom: 3px solid #d1fae5;
-            padding-bottom: 16px;
-            margin-bottom: 24px;
+        }
+        .subtitle {
+            font-size: 18px;
+            color: #047857;
+            font-weight: 500;
+            margin-top: 2px;
         }
         .badge {
             display: inline-block;
-            background: #047857;
-            color: white;
-            font-weight: 700;
+            background: #d1fae5;
+            color: #065f46;
             font-size: 14px;
-            padding: 6px 18px;
+            font-weight: 600;
+            padding: 4px 18px;
             border-radius: 40px;
-            margin-bottom: 20px;
-            letter-spacing: 0.5px;
+            margin-top: 10px;
         }
-        .live-link {
-            display: inline-block;
-            background: #0f172a;
-            color: white;
-            font-size: 20px;
-            font-weight: 700;
-            padding: 14px 32px;
-            border-radius: 50px;
-            text-decoration: none;
-            margin: 16px 0 28px 0;
-            transition: 0.15s;
-        }
-        .live-link:hover {
-            background: #1e293b;
-            transform: scale(1.02);
+        .divider {
+            height: 2px;
+            background: #e2e8f0;
+            margin: 28px 0 30px 0;
         }
         h2 {
-            font-size: 24px;
+            font-size: 22px;
             color: #0f172a;
-            margin-top: 36px;
-            margin-bottom: 12px;
-            border-left: 5px solid #047857;
-            padding-left: 16px;
+            margin: 28px 0 10px 0;
         }
         p {
-            margin-bottom: 14px;
             color: #334155;
+            margin-bottom: 16px;
+            font-size: 17px;
         }
-        ul,
-        .grid-list {
-            list-style: none;
-            padding: 0;
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 10px 30px;
-            margin: 16px 0 8px 0;
+        .highlight {
+            background: #f0fdf4;
+            border-left: 4px solid #047857;
+            padding: 16px 22px;
+            border-radius: 12px;
+            margin: 22px 0;
         }
-        .grid-list li::before {
-            content: "✓ ";
-            color: #047857;
+        .btn {
+            display: inline-block;
+            background: #047857;
+            color: white;
+            font-size: 19px;
             font-weight: 700;
+            padding: 16px 40px;
+            border-radius: 60px;
+            text-decoration: none;
+            margin: 12px 0 8px 0;
+            transition: 0.15s;
+            box-shadow: 0 8px 20px rgba(4, 120, 87, 0.25);
         }
-        table {
-            width: 100%;
-            border-collapse: collapse;
-            margin: 16px 0 10px 0;
-            font-size: 15px;
+        .btn:hover {
+            background: #065f46;
+            transform: scale(1.02);
         }
-        th,
-        td {
-            text-align: left;
-            padding: 10px 14px;
-            border-bottom: 1px solid #e2e8f0;
-        }
-        th {
-            background: #f1f5f9;
-            font-weight: 600;
+        .btn-secondary {
+            display: inline-block;
+            background: #e2e8f0;
             color: #0f172a;
+            font-size: 17px;
+            font-weight: 600;
+            padding: 14px 34px;
+            border-radius: 60px;
+            text-decoration: none;
+            margin: 8px 12px 8px 0;
+            transition: 0.15s;
         }
-        .code-block {
-            background: #1e293b;
-            color: #e2e8f0;
-            padding: 18px 22px;
-            border-radius: 16px;
-            font-family: 'Courier New', monospace;
-            font-size: 14px;
-            overflow-x: auto;
-            margin: 16px 0;
-            white-space: pre-wrap;
-            word-break: break-all;
+        .btn-secondary:hover {
+            background: #cbd5e1;
+        }
+        .flex-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin: 16px 0 6px 0;
         }
         .footer {
             margin-top: 40px;
@@ -123,81 +115,115 @@
             color: #64748b;
             text-align: center;
         }
-        @media (max-width: 600px) {
+        .urdu {
+            font-family: 'Noto Nastaliq Urdu', 'Alvi Nastaleeq', 'Jameel Noori Nastaleeq', sans-serif;
+            font-size: 20px;
+            color: #1e293b;
+            direction: rtl;
+            margin: 10px 0 14px 0;
+        }
+        @media (max-width: 500px) {
             .container {
-                padding: 28px 18px;
+                padding: 30px 20px;
             }
-            h1 {
+            .title {
                 font-size: 28px;
             }
-            .grid-list {
-                grid-template-columns: 1fr;
-            }
-            .live-link {
+            .btn {
                 font-size: 17px;
-                padding: 12px 24px;
+                padding: 14px 28px;
                 width: 100%;
                 text-align: center;
+            }
+            .btn-secondary {
+                width: 100%;
+                text-align: center;
+            }
+            .flex-buttons {
+                flex-direction: column;
             }
         }
     </style>
 </head>
 <body>
-    <div class="container">
 
-        <span class="badge">🩺 Portfolio Project</span>
-        <h1>Dr. Fazal Wellness Screening</h1>
+<div class="container">
 
-        <p><strong>Secure, bilingual (English/Urdu) patient pre-screening tool for mental health, diabetes, and hypertension.</strong></p>
+    <!-- Header -->
+    <div class="title">Dr. Hamid Fazal</div>
+    <div class="subtitle">MBBS, ECFMG Certified, PGD (Nutrition)</div>
+    <div class="badge">🩺 Physician · Karachi, Pakistan</div>
 
-        <a class="live-link" href="https://dr-fazal-screening.vercel.app" target="_blank">🚀 Visit Live App</a>
+    <div class="urdu">ڈاکٹر حمید فضل · طب اور غذائیت کے ماہر</div>
 
-        <h2>📋 Overview</h2>
-        <p>This web app was built for my private practice in Karachi, Pakistan. Patients or caregivers fill out a short form before a visit. The system collects clinical data, applies deterministic triage logic (BP &gt; 180/120, Glucose &gt; 300, suicidal ideation), stores submissions in Google Sheets, and sends me an instant email notification.</p>
+    <div class="divider"></div>
 
-        <h2>🛠️ Tech Stack</h2>
-        <ul class="grid-list">
-            <li>React + Vite (Frontend)</li>
-            <li>Google Apps Script (Backend)</li>
-            <li>Google Sheets (Database)</li>
-            <li>Vercel (Hosting)</li>
-            <li>GitHub (Source Control)</li>
-            <li>Email Notifications</li>
-        </ul>
+    <!-- Welcome -->
+    <p>
+        <strong>Welcome.</strong> I'm a physician with a deep commitment to <strong>whole-person care</strong> — treating not just the illness, but the person behind it.
+    </p>
 
-        <h2>🧪 Clinical Scope</h2>
-        <ul class="grid-list">
-            <li>Mental Health (mood + safety)</li>
-            <li>Diabetes (blood sugar)</li>
-            <li>Hypertension (BP)</li>
-            <li>Nutrition &amp; General</li>
-        </ul>
+    <p>
+        My practice focuses on <strong>Mental Health, Diabetes, Hypertension, and Clinical Nutrition</strong>. I believe in listening carefully, explaining clearly, and working with you to create a plan that fits your life.
+    </p>
 
-        <h2>🔐 Security &amp; Triage</h2>
-        <ul class="grid-list">
-            <li>Shared secret authentication</li>
-            <li>Deterministic URGENT flags</li>
-            <li>No LLM dependence for safety</li>
-            <li>Email alerts for every submission</li>
-        </ul>
-
-        <h2>📁 GitHub Repository</h2>
-        <p>
-            <a href="https://github.com/YOUR-USERNAME/dr-fazal-screening" target="_blank">
-                https://github.com/YOUR-USERNAME/dr-fazal-screening
-            </a>
-        </p>
-
-        <h2>📧 Notifications</h2>
-        <p>All submissions send an email to <strong>hamidfazal.ncot@gmail.com</strong> with patient details and triage tier.</p>
-
-        <h2>✅ Status</h2>
-        <p><strong style="color:#047857;">● Active</strong> — currently used in clinical practice.</p>
-
-        <div class="footer">
-            Dr. Hamid Fazal · MBBS, ECFMG Certified, PGD (Nutrition) · Karachi, Pakistan
-        </div>
-
+    <!-- Highlight Box -->
+    <div class="highlight">
+        <strong>🌱 You don't have to figure it out alone.</strong><br />
+        Whether you're managing a chronic condition, feeling overwhelmed, or just want to understand your health better — I'm here to help.
     </div>
+
+    <!-- What I Help With -->
+    <h2>🧠 What I Can Help With</h2>
+    <ul style="padding-left: 22px; color: #334155; font-size: 17px; margin-bottom: 12px;">
+        <li><strong>Mental Health</strong> — anxiety, depression, stress, burnout</li>
+        <li><strong>Diabetes</strong> — type 2, prediabetes, nutrition management</li>
+        <li><strong>Hypertension</strong> — blood pressure control and lifestyle</li>
+        <li><strong>Nutrition</strong> — weight management, diet planning, metabolic health</li>
+        <li><strong>Preventive Care</strong> — screening, early detection, wellness</li>
+    </ul>
+
+    <!-- Education / Trust -->
+    <h2>📚 Background</h2>
+    <p>
+        I hold an <strong>MBBS</strong> degree, am <strong>ECFMG Certified</strong> (US medical licensing pathway), and have a <strong>Postgraduate Diploma in Nutrition</strong>. 
+        I bring both clinical rigor and a compassionate, patient-centered approach to every consultation.
+    </p>
+
+    <!-- Call to Action -->
+    <h2 style="margin-top: 34px;">📅 Let's Talk</h2>
+    <p>
+        Taking the first step can feel hard — but it's the most important one. 
+        I offer <strong>in-person</strong> and <strong>telehealth</strong> consultations. 
+        You'll be heard, respected, and supported.
+    </p>
+
+    <div class="flex-buttons">
+        <a class="btn" href="https://dr-fazal-screening.vercel.app" target="_blank">
+            📋 Pre-Visit Screening Form
+        </a>
+        <a class="btn-secondary" href="mailto:hamidfazal.ncot@gmail.com">
+            ✉️ Email Me
+        </a>
+    </div>
+
+    <p style="font-size: 15px; color: #64748b; margin-top: 8px;">
+        ⏳ Use the screening form to save time before your appointment.
+    </p>
+
+    <div class="divider"></div>
+
+    <!-- Footer -->
+    <div class="footer">
+        Dr. Hamid Fazal · MBBS, ECFMG Certified, PGD (Nutrition)<br />
+        Karachi, Pakistan<br />
+        <span style="font-size: 13px; color: #94a3b8;">
+            This site is for educational and appointment purposes. It does not replace emergency care.
+            In crisis? Call 15 or visit your nearest ER.
+        </span>
+    </div>
+
+</div>
+
 </body>
 </html>
